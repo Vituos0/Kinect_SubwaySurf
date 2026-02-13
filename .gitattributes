@@ -2,7 +2,6 @@
 # Default
 # =========================
 * text=auto
-
 # =========================
 # Unity / Code (NORMAL GIT)
 # =========================
@@ -17,14 +16,12 @@
 *.ini       text eol=lf
 *.md        text eol=lf
 *.meta      text eol=lf
-
 # =========================
 # Git LFS - Native plugins
 # =========================
 *.dll       filter=lfs diff=lfs merge=lfs -text
 *.exe       filter=lfs diff=lfs merge=lfs -text
 *.data      filter=lfs diff=lfs merge=lfs -text
-
 # =========================
 # Git LFS - Media 
 # =========================
@@ -34,3 +31,9 @@
 *.wav       filter=lfs diff=lfs merge=lfs -text
 *.mp4       filter=lfs diff=lfs merge=lfs -text
 *.mp3       filter=lfs diff=lfs merge=lfs -text
+# =========================
+# Git LFS - AI Models
+# =========================
+*.onnx      filter=lfs diff=lfs merge=lfs -text
+*.pb        filter=lfs diff=lfs merge=lfs -text
+*.asset     filter=lfs diff=lfs merge=lfs -text
