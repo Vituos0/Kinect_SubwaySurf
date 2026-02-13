@@ -59,7 +59,11 @@ public class RunPlayerController : MonoBehaviour
             animator.SetBool("IsJumping",false);
         }    
     }
-
+    
+    public void SetLane(int lane)
+    {
+        desiredLane = lane;
+    }
 
     public void TestControls()
     {
@@ -87,7 +91,7 @@ public class RunPlayerController : MonoBehaviour
 
     public void Jump()
     {
-        if (!char_controller.isGrounded) return;
+       // if (!char_controller.isGrounded) return;
         verticalVelocity = jumpForce;
         animator.SetBool("IsJumping", true);
     }
